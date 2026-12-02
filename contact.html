@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Majlis | Majlis Café</title>
+  <meta name="description" content="Book a PC, PlayStation Majlis room or VR Zone at Majlis Café in Al Khobar.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- ستايل الموقع الموحد (لازم أول سطر) -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- ستايل صفحة التواصل الخاص: تحته -->
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a href="index.html" class="logo">MAJLIS <span lang="ar">مجلس</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html" class="active">Book</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="sadu"></div>  <main class="contact-page">
+
+    <section class="contact-hero">
+      <h1>Book Your <span class="accent">Majlis</span></h1>
+      <p>Ahlan! Your seat is ready. Pick a station, choose a time, and pull up a cushion.</p>
+    </section>
+
+    <div class="contact-grid">
+
+      <!-- ===== معلومات التواصل وساعات العمل ===== -->
+      <aside class="info-card">
+        <h2>Find Us</h2>
+        <p><strong>Location:</strong> Al Khobar, Eastern Province</p>
+        <p><strong>Email:</strong> <a href="mailto:hello@majliscafe.example">hello@majliscafe.example</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+966500000000">+966 50 000 0000</a></p>
+
+        <h2>Working Hours</h2>
+        <table class="hours-table">
+          <tr><th>Days</th><th>Hours</th></tr>
+          <tr><td>Every day</td><td>4:00 PM – 2:00 AM</td></tr>
+        </table>
+
+        <p class="note">Tournaments: FIFA Thursdays &amp; Baloot Fridays.</p>
+      </aside>
+
+      <!-- ===== فورم الحجز ===== -->
+      <form class="booking-form" action="#" method="post">
+        <h2>Reserve a Spot</h2>
+        <p class="required-note">Fields marked <span class="star">*</span> are required.</p>
+
+        <div class="form-group">
+          <label for="name">Full Name <span class="star">*</span></label>
+          <input type="text" id="name" name="name" placeholder="e.g. Lina Khaled" required minlength="3">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email <span class="star">*</span></label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number <span class="star">*</span></label>
+          <input type="tel" id="phone" name="phone" placeholder="05XXXXXXXX"
+                 pattern="05[0-9]{8}" title="Saudi mobile number: 10 digits starting with 05" required>
+        </div>
+
+        <!-- القائمة المنسدلة -->
+        <div class="form-group">
+          <label for="station">Choose Your Station <span class="star">*</span></label>
+          <select id="station" name="station" required>
+            <option value="">-- Select a station --</option>
+            <option value="pc">PC Arena</option>
+            <option value="ps">PlayStation Majlis (up to 6 people)</option>
+            <option value="vr">VR Zone</option>
+            <option value="baloot">Baloot &amp; Board Games</option>
+            <option value="tournament">Join a Tournament</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Date <span class="star">*</span></label>
+            <input type="date" id="date" name="date" required>
+          </div>
+          <div class="form-group">
+            <label for="time">Time <span class="star">*</span></label>
+            <input type="time" id="time" name="time" min="16:00" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="guests">Number of People</label>
+          <input type="number" id="guests" name="guests" min="1" max="6" value="1">
+        </div>
+
+        <fieldset class="form-group">
+          <legend>Duration <span class="star">*</span></legend>
+          <label class="radio"><input type="radio" name="duration" value="1h" required> 1 hour</label>
+          <label class="radio"><input type="radio" name="duration" value="3h"> 3 hours</label>
+          <label class="radio"><input type="radio" name="duration" value="day"> Full day</label>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="message">Notes</label>
+          <textarea id="message" name="message" rows="4" placeholder="Any special request? Tell us here."></textarea>
+        </div>
+
+        <label class="checkbox">
+          <input type="checkbox" name="agree" required>
+          I agree to be contacted about my booking. <span class="star">*</span>
+        </label>
+
+     <button type="submit" class="btn btn-primary">Book Your Majlis</button>
+      </form>
+
+    </div>
+  </main>
+
+ <div class="sadu"></div>
+  <footer class="site-footer">
+    <p>King Saud St, Al Khobar · Open daily 4 PM – 2 AM</p>
+    <p><a href="https://maps.google.com/?q=Al+Khobar" target="_blank">Find us on Google Maps</a></p>
+    <p>© 2026 Majlis Café · DGD113 Final Project</p>
+  </footer>
+
+</body>
+</html>
